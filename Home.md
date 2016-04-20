@@ -1,5 +1,10 @@
 Welcome to the openssl wiki!
 
+
+http://stackoverflow.com/questions/34410711/how-to-build-openssl-in-vs2015-x86cpuid-asm-is-an-empty-file
+https://github.com/disig/SoftHSM2-for-Windows/blob/master/BUILDING.md
+
+
 Building OpenSSL 1.0.2d as a static library on Windows
 Note: Following text is extracted from my building instructions for SoftHSM2.
 
